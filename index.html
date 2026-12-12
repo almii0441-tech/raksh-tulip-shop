@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b2b83">
+  <meta name="description" content="A tiny flower shop made just for Raksh. Pick a bouquet for whatever kind of day you're having.">
+  <title>Raksh’s Little Flower Shop 💜🐈</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--deep:#241331;--plum:#39204f;--plum2:#55316f;--violet:#70478c;--purple:#8b63a8;--lav:#cdb5e2;--pale:#eee3f7;--paper:#fbf6ff;--ink:#382346;--muted:#755f86;--pink:#e7c8e8;--shadow:0 18px 45px #24133135}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#e8dcf1;background-image:radial-gradient(#fff9 1px,transparent 1px),linear-gradient(135deg,#e8dcf1,#f5ecfa 52%,#d9c6e9);background-size:18px 18px,auto}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.topbar{position:sticky;top:0;z-index:20;background:#281637f2;color:#f8edff;border-bottom:1px solid #c7a6e455;backdrop-filter:blur(12px)}.nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:700 28px 'Caveat',cursive;white-space:nowrap}.brand span{color:#d8b8f2}.navlinks{display:flex;gap:23px;align-items:center;font:600 17px 'Cormorant Garamond',serif}.navlinks a:hover{color:#e2c5ff}.nav-cta{border:1px solid #d9b9ed;background:#ead9f6;color:#49295f;padding:8px 14px;border-radius:30px;font:600 18px 'Caveat',cursive;white-space:nowrap}.menu-btn{display:none;border:1px solid #876b9b;background:transparent;color:#fff;border-radius:10px;padding:7px 10px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 22px 55px}.shopfront{position:relative;overflow:hidden;border:8px solid #422756;border-radius:24px 24px 12px 12px;box-shadow:var(--shadow);background:linear-gradient(90deg,#241331e8,#432454b9),url('assets/flower-shop-reference.jpg') center 48%/cover;min-height:420px;color:#fff4ff;display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;padding:28px 34px;gap:18px}.shopfront:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#24133188,transparent 58%);pointer-events:none}.shopfront>*{position:relative}.chalk{font:500 26px 'Caveat',cursive;line-height:1.18;max-width:235px;color:#fff1ff;text-shadow:0 2px 8px #170d1d}.chalk small{display:block;font:600 12px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#e4c9f5;margin-bottom:10px}.sign{align-self:start;margin-top:8px;text-align:center;background:#f2e6fb;color:#48285f;padding:18px 22px 16px;border:5px double #a77bc3;outline:1px solid #f8efff;box-shadow:0 8px 20px #140b1b88;transform:rotate(-1deg);border-radius:48% 48% 14px 14px}.sign h1{font:700 clamp(37px,5vw,64px)/.83 'Caveat',cursive;margin:0 0 10px;color:#4b2865}.sign p{margin:0;font:italic 18px 'Cormorant Garamond',serif;color:#70478c}.shopkeeper{align-self:end;justify-self:center;width:min(100%,270px);height:310px;object-fit:cover;object-position:top center;border-radius:135px 135px 18px 18px;border:5px solid #ead8f7;box-shadow:0 12px 28px #170d1c88;filter:saturate(.92);background:#6b4781}.welcome-note{justify-self:end;max-width:235px;background:#f4e9fc;color:#4a2c60;padding:18px 18px 20px;transform:rotate(2deg);box-shadow:5px 9px 0 #24152c55;font:600 25px 'Caveat',cursive;line-height:1.12;border:2px dashed #b894d2}.welcome-note small{display:block;font:500 14px 'DM Sans',sans-serif;line-height:1.55;margin-top:9px;color:#755b89}
+.section-head{text-align:center;margin:40px 0 24px}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#805d9a;font-weight:700}.section-head h2{font:700 clamp(38px,5vw,54px)/.95 'Caveat',cursive;color:#48285f;margin:8px 0}.section-head p{color:#755f86;margin:7px 0 0;font:italic 19px 'Cormorant Garamond',serif}.bouquet-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:17px}.bouquet{position:relative;border:2px solid #c9addf;border-radius:18px 18px 23px 23px;background:linear-gradient(145deg,#fffaff,#eee2f8);padding:14px 12px 16px;min-height:220px;box-shadow:0 5px 0 #a889c733,0 12px 22px #50365318;transition:transform .2s,box-shadow .2s;text-align:center;color:#492d60;overflow:hidden}.bouquet:before{content:' ';position:absolute;inset:6px;border:1px dashed #d5bee7;border-radius:13px;pointer-events:none}.bouquet:hover{transform:translateY(-7px) rotate(-1deg);box-shadow:0 8px 0 #9e7c9a22,0 18px 25px #50365328}.bouquet:focus-visible,.nav a:focus-visible,button:focus-visible{outline:3px solid #a87bc9;outline-offset:3px}.bouquet .flower{height:105px;display:grid;place-items:center;font-size:65px;filter:drop-shadow(0 5px 3px #6d3d5c22)}.bouquet h3{font:600 22px/1.02 'Caveat',cursive;margin:4px 0 5px;min-height:34px}.bouquet .tag{font-size:10px;color:#866b9b;letter-spacing:.5px;margin-bottom:9px}.bouquet .open{display:inline-flex;align-items:center;gap:6px;background:#684384;color:#fff5ff;border:0;border-radius:30px;padding:7px 12px;font-size:11px;box-shadow:0 3px 0 #432956}.bouquet .open:hover{background:#8b63a8}.clover{position:absolute;right:11px;top:8px;color:#7c5b9c;font-size:17px;z-index:1}
+.extras{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:36px}.paper-panel{background:#f7effd;border:2px solid #c6a9dc;padding:24px;border-radius:17px;box-shadow:5px 7px 0 #60456824;position:relative}.paper-panel h3{font:700 32px 'Caveat',cursive;margin:0 0 8px;color:#56316f}.paper-panel p{line-height:1.65;color:#6e5880;margin:0}.mini-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.pill{border:1px solid #b99bcf;background:#fffaff;color:#56366e;border-radius:30px;padding:10px 14px;font-size:12px;box-shadow:0 3px 0 #d7c2e7}.pill:hover{background:#e9d9f5;transform:translateY(-2px)}.cat-panel{background:linear-gradient(135deg,#39204f,#63417a);color:#f8e9ff;border:2px solid #b896d2;border-radius:17px;padding:22px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow)}.cat-face{font-size:68px;flex:0 0 auto}.cat-panel h3{font:700 31px 'Caveat',cursive;margin:0 0 4px}.cat-panel p{font-size:13px;line-height:1.55;color:#eadcf5;margin:0}.cat-panel button{margin-top:10px;background:#f0e1fb;color:#4a2c60;border:0;border-radius:30px;padding:9px 13px;font-size:12px}.footer{text-align:center;padding:37px 12px 8px;color:#684f7b}.footer .quote{font:600 29px 'Caveat',cursive}.footer small{display:block;margin-top:8px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#927ba5}.secret{position:fixed;right:18px;bottom:18px;z-index:15;border:2px solid #d8c0ed;background:#593774;color:#fff0ff;border-radius:50%;width:60px;height:60px;font-size:27px;box-shadow:0 7px 18px #2b193b55;transition:transform .2s}.secret:hover{transform:rotate(15deg) scale(1.07)}
+.modal{position:fixed;inset:0;z-index:50;display:none;place-items:center;padding:18px;background:#1e1428c9;backdrop-filter:blur(7px)}.modal.show{display:grid}.letter{width:min(540px,100%);max-height:90vh;overflow:auto;position:relative;background:linear-gradient(145deg,#fffaff,#eee1f8);border:7px double #b18bcf;border-radius:18px;padding:32px 30px 28px;text-align:center;box-shadow:0 25px 80px #100a16aa;animation:pop .25s ease-out}.letter:before{content:'✿  🍀  ✿';display:block;color:#956ab3;font-size:22px}.letter .letter-flower{font-size:60px;margin:4px 0}.letter h2{font:700 40px 'Caveat',cursive;color:#54316c;margin:4px 0 12px}.letter p{font:500 21px/1.55 'Cormorant Garamond',serif;color:#5c486a;white-space:pre-line;margin:0 0 18px}.letter .signoff{font:600 24px 'Caveat',cursive;color:#80549d}.close{position:absolute;right:12px;top:10px;border:0;background:transparent;color:#654d77;font-size:26px}.letter .tiny{font-size:11px;color:#9a82a6;margin-top:17px}@keyframes pop{from{opacity:0;transform:translateY(15px) scale(.96)}to{opacity:1;transform:none}}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:70;background:#39204f;color:#fff1ff;padding:12px 18px;border-radius:30px;box-shadow:var(--shadow);font-size:13px;transition:.25s;max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.shopfront{grid-template-columns:.8fr 1fr;min-height:350px}.shopfront .sign{grid-column:1/-1;grid-row:1;justify-self:center;margin:0}.chalk{grid-column:1;grid-row:2}.shopkeeper{grid-column:2;grid-row:2;height:245px;width:210px}.welcome-note{display:none}.bouquet-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.nav{padding:10px 14px}.brand{font-size:24px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:55px;left:10px;right:10px;background:#39204f;padding:16px;border-radius:14px;box-shadow:var(--shadow);flex-direction:column;gap:14px}.navlinks.open{display:flex}.nav-cta{font-size:16px;padding:7px 10px}.wrap{padding:16px 13px 38px}.shopfront{display:flex;flex-direction:column;min-height:0;padding:18px 15px 20px;gap:14px;background-position:center}.sign{order:0;width:min(100%,330px);padding:14px}.sign h1{font-size:46px}.shopkeeper{order:1;width:190px;height:225px;align-self:center}.chalk{order:2;text-align:center;max-width:290px;font-size:24px}.welcome-note{display:block;order:3;max-width:290px;justify-self:center;text-align:center}.bouquet-grid{grid-template-columns:repeat(2,1fr);gap:11px}.bouquet{min-height:195px;padding:12px 8px}.bouquet .flower{height:88px;font-size:55px}.bouquet h3{font-size:20px}.extras{grid-template-columns:1fr}.section-head{margin:30px 0 18px}.letter{padding:27px 20px 22px}.letter p{font-size:20px}.secret{width:53px;height:53px;right:12px;bottom:12px}}
+
+/* Purple boutique refresh: richer colour, softer cards, and a little more life. */
+:root{--deep:#1d0d32;--plum:#32134f;--plum2:#4a2070;--violet:#65328f;--purple:#8651b5;--lav:#c9a7ec;--pale:#eee1ff;--paper:#fbf7ff;--ink:#321b4a;--muted:#74558f;--pink:#d9b9f5;--shadow:0 18px 45px #28103f38}
+body{background-color:#e8d8fb;background-image:radial-gradient(#fff9 1px,transparent 1px),linear-gradient(135deg,#e5d3f8,#f6efff 52%,#d7c0f1)}
+.topbar{background:#241035f5;border-bottom:1px solid #cba7f477}.brand span,.navlinks a:hover{color:#d9b8ff}.nav-cta{background:#e9d8ff;color:#452064;border-color:#c6a2e8}
+.shopfront{border-color:#32164e;background-image:linear-gradient(90deg,#1e0d35d9,#43205ab5),url('./assets/flower-shop-reference.jpg')}.shopfront:before{background:linear-gradient(0deg,#1b0b2c77,transparent 58%)}
+.sign{background:#f1e5ff;color:#44205f;border-color:#9b70c2}.sign h1{color:#542477}.sign p{color:#75449a}
+.shopkeeper{object-fit:contain;object-position:center bottom;background:linear-gradient(145deg,#6b3a91,#32164f);padding:5px;border-color:#e7d5fb;min-height:250px}
+.welcome-note{background:#f2e7ff;color:#472260;border-color:#a87acb;box-shadow:5px 9px 0 #25103666}.welcome-note small{color:#6e4b88}.note-stamp{display:block;margin-top:12px;padding-top:8px;border-top:1px dashed #b995d5;color:#8051a5;font:700 10px 'DM Sans',sans-serif;letter-spacing:1.2px}
+.section-head h2,.paper-panel h3{color:#542477}.eyebrow{color:#74449b}.section-head p{color:#74558f}
+.bouquet-grid{gap:19px}.bouquet{background:linear-gradient(150deg,#fffaff 0%,#f2e7ff 58%,#e8d7fb 100%);border:2px solid #c3a0e4;border-radius:21px 21px 25px 25px;box-shadow:0 5px 0 #9870bb44,0 13px 24px #3d1b5b20}.bouquet:before{border:1px dashed #c5a4e4;border-radius:16px}.bouquet:after{content:'✦  ✿  ✦';position:absolute;bottom:7px;left:0;right:0;color:#b28bd3;font-size:10px;letter-spacing:5px;opacity:.75}.bouquet:hover{box-shadow:0 8px 0 #9870bb33,0 20px 30px #3d1b5b2b}.bouquet .flower{filter:drop-shadow(0 6px 4px #673b8a30);transform:translateY(2px)}.bouquet h3{color:#4e276d}.bouquet .tag{color:#8964a5}.bouquet .open{background:#603487;box-shadow:0 3px 0 #3c1d5c}.bouquet .open:hover{background:#8651b5}.clover{color:#8053a4}
+.paper-panel{background:linear-gradient(145deg,#fffaff,#eee2fc);border-color:#c5a3e2;box-shadow:5px 7px 0 #60456824}.paper-panel p{color:#6e5485}.pill{border-color:#c3a2e1;background:#fffaff;color:#583276;box-shadow:0 3px 0 #d6c0eb}.pill:hover{background:#eadbfa}.cat-panel{background:linear-gradient(135deg,#2c1246,#61358a 65%,#7a4aa2);border-color:#c5a0e5}.cat-panel button{background:#f0e4ff;color:#4a2469}.footer{color:#684786}.footer .quote{color:#5c327d}.footer small{color:#9275ae}.secret{background:#603487;border-color:#d8c0ed}.letter{background:linear-gradient(145deg,#fffaff,#eee2fc);border-color:#ad83d0}.letter h2{color:#542477}.letter p{color:#59416d}.letter .signoff{color:#8051a5}.toast{background:#32134f}
+.bouquet:nth-child(3n+1){transform:rotate(-.7deg)}.bouquet:nth-child(3n+2){transform:rotate(.6deg)}.bouquet:nth-child(3n+1):hover,.bouquet:nth-child(3n+2):hover{transform:translateY(-7px) rotate(0)}
+@media(max-width:620px){.bouquet:nth-child(n){transform:none}.bouquet:nth-child(n):hover{transform:translateY(-4px)}.shopkeeper{object-fit:contain;width:210px;height:245px}.welcome-note{display:block}.bouquet{min-height:205px}.bouquet .open{font-size:10px;padding:7px 9px}}
+
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* New interactive friendship areas */
+.new-section{margin-top:54px;scroll-margin-top:85px}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.feature-card{background:linear-gradient(145deg,#fffaff,#eee2f8);border:2px solid #c9addf;border-radius:19px;padding:21px;box-shadow:0 6px 0 #a889c733,0 14px 25px #50365312;color:#4c3260}.feature-card h3{font:700 29px 'Caveat',cursive;color:#56316f;margin:5px 0 7px}.feature-card p{font-size:13px;line-height:1.65;color:#755f86;margin:0 0 12px}.feature-icon{font-size:38px}.status-chip{display:inline-block;border:1px solid #c5a7d9;background:#f6edfc;color:#74518d;padding:6px 10px;border-radius:30px;font-size:10px;letter-spacing:.3px}.plan-add{margin-top:16px}.inline-form{display:flex;gap:9px;flex-wrap:wrap}.inline-form input{flex:1;min-width:190px}.action-btn{border:0;border-radius:30px;background:#684384;color:#fff7ff;padding:11px 17px;font-weight:700;font-size:12px;box-shadow:0 4px 0 #432956}.action-btn:hover{background:#865da3;transform:translateY(-1px)}.saved-list{padding-left:20px;color:#684d7e;font-size:13px;line-height:1.8}.journal-layout,.calendar-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:17px;align-items:start}.feature-card label{display:block;font-size:11px;font-weight:700;color:#765a8b;margin:12px 0 5px}.feature-card input,.feature-card textarea,.feature-card select{width:100%;border:1px solid #c7add9;border-radius:10px;background:#fffaff;color:#49305d;padding:11px 12px;font:13px 'DM Sans',sans-serif;outline:none}.feature-card textarea{resize:vertical;line-height:1.5}.feature-card input:focus,.feature-card textarea:focus,.feature-card select:focus{border-color:#875eaa;box-shadow:0 0 0 3px #cdb5e255}.journal-compose .action-btn,.calendar-layout .action-btn{margin-top:14px}.small-note{font-size:10px!important;color:#917da0!important;margin-top:13px!important;border-top:1px dashed #d4c0e2;padding-top:10px}.photo-preview{margin-top:8px;min-height:48px;border:1px dashed #c5a7d9;border-radius:12px;padding:8px;color:#9079a1;font-size:11px}.photo-preview img{max-width:100%;max-height:190px;object-fit:contain;border-radius:9px}.journal-wall-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.journal-wall-head h3{margin:0}.journal-wall-head p{margin:3px 0 0}.soft-btn{border:1px solid #c3a6d8;background:#f9f2ff;color:#684384;border-radius:25px;padding:8px 11px;font-size:11px}.journal-entries,.event-list{display:grid;gap:11px;margin-top:15px}.journal-entry,.event-item{background:#fffaff;border:1px solid #dfcde9;border-radius:13px;padding:13px}.journal-entry h4,.event-item h4{font:700 23px 'Caveat',cursive;color:#57346f;margin:0 0 3px}.entry-meta{font-size:10px;color:#987fa8;margin-bottom:7px}.journal-entry p{white-space:pre-wrap;margin:0;color:#654e78;font-size:13px;line-height:1.55}.journal-entry img{max-width:100%;max-height:240px;object-fit:contain;border-radius:10px;margin-top:9px}.entry-actions{display:flex;justify-content:flex-end;margin-top:8px}.delete-entry{border:0;background:transparent;color:#9979a9;font-size:11px;text-decoration:underline}.empty-state{color:#987fa8;font:italic 18px 'Cormorant Garamond',serif;padding:14px}.event-date{font-size:11px;color:#8b6ba1;font-weight:700}.snack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.snack-tile{background:#f8f0fd;border:1px solid #d3bce2;border-radius:16px;padding:18px;text-align:center;box-shadow:0 5px 0 #a889c722}.snack-tile span{display:block;font-size:35px;margin-bottom:7px}.snack-tile b{display:block;color:#57366e;font:700 23px 'Caveat',cursive}.snack-tile small{display:block;color:#846d95;font-size:11px;line-height:1.5;margin-top:5px}
+@media(max-width:900px){.feature-grid{grid-template-columns:repeat(2,1fr)}.snack-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.journal-layout,.calendar-layout{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr;gap:10px}.feature-card{padding:16px}.feature-card h3{font-size:25px}.snack-grid{gap:9px}.snack-tile{padding:13px 9px}.journal-wall-head{align-items:flex-start;flex-direction:column}.inline-form .action-btn{width:100%}}
+
+
+
+/* A brighter, more playful boutique refresh */
+:root{
+ --deep:#29153b;--plum:#48245f;--plum2:#65377e;--violet:#8053a0;--purple:#a078c2;
+ --lav:#d8c0f0;--pale:#f4eafd;--paper:#fffaff;--ink:#3f2851;--muted:#79638c;
+ --pink:#f4c9df;--shadow:0 18px 45px #43245c26;
+ --mint:#d9f0df;--butter:#fff0bd;--peach:#ffdfcf;--sky:#dcecff;
+}
+body{font-family:'Nunito',sans-serif;background-color:#f2e8fb;background-image:radial-gradient(circle at 12% 18%,#fff8 0 2px,transparent 3px),radial-gradient(circle at 82% 36%,#e7c9f780 0 2px,transparent 3px),radial-gradient(circle at 30% 80%,#fff9 0 1.5px,transparent 2.5px),linear-gradient(135deg,#f5eafb 0%,#fcecf4 42%,#e7e0fb 72%,#e4f2ed 100%);background-size:34px 34px,47px 47px,29px 29px,auto;background-attachment:fixed}
+.topbar{background:linear-gradient(90deg,#2b173dF5,#56306fF5 55%,#70477fF5);box-shadow:0 5px 22px #29153b22}
+.brand,.nav-cta,.chalk,.welcome-note,.section-head h2,.bouquet h3,.paper-panel h3,.cat-panel h3,.footer .quote,.letter h2,.letter .signoff,.feature-card h3,.journal-entry h4,.event-item h4,.snack-tile b{font-family:'Caveat',cursive}
+.navlinks{font-family:'Fraunces',serif;font-size:16px}
+.wrap{padding-top:34px}
+.shopfront{border:8px solid #5a3471;border-radius:28px 28px 18px 18px;box-shadow:0 22px 55px #39204f35,0 0 0 5px #fff8;min-height:455px;background-image:linear-gradient(90deg,#28143bc9,#48245f88 54%,#2b173caa),url('assets/flower-shop-reference.jpg');background-position:center 48%;}
+.shopfront:after{content:'✿  ✧  ♡  ✧  ✿';position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ffe8ffb8;font-size:19px;letter-spacing:12px;pointer-events:none}
+.sign{background:linear-gradient(145deg,#fff8e8,#f8e5fa 55%,#e8ddff);border-color:#c69cda;box-shadow:0 9px 0 #321b4640,0 14px 25px #1b102b66;}
+.sign h1{font-family:'Fraunces',serif;font-weight:700;letter-spacing:-1.5px;line-height:.98;text-shadow:1px 2px 0 #d9b9e7}
+.sign p{font-family:'Nunito',sans-serif;font-weight:800;letter-spacing:.3px}
+.shopkeeper{border:6px solid #fff0fb;box-shadow:0 0 0 4px #c69edb,0 15px 35px #160b2780;filter:saturate(1.08) contrast(1.02);transition:transform .35s ease}
+.shopkeeper:hover{transform:translateY(-5px) rotate(1deg)}
+.welcome-note{background:linear-gradient(145deg,#fff3c9,#ffe4e9);border:2px dashed #d79ab9;box-shadow:5px 9px 0 #24152c55,0 0 0 5px #fff4;}
+.welcome-note small{font-family:'Nunito',sans-serif;font-weight:700}
+.section-head{position:relative;margin:48px 0 26px}
+.section-head:before,.section-head:after{content:'✿';position:absolute;top:8px;color:#b27bc9;font-size:27px;opacity:.8}
+.section-head:before{left:calc(50% - 175px)}.section-head:after{right:calc(50% - 175px)}
+.eyebrow{color:#9861a8;letter-spacing:2.5px}
+.section-head h2{font-family:'Fraunces',serif;font-size:clamp(30px,4.5vw,46px);font-weight:700;letter-spacing:-1px;color:#59336f}
+.section-head p{font-family:'Nunito',sans-serif;font-size:14px;font-style:normal;font-weight:700;color:#80668e}
+.bouquet-grid{gap:19px}
+.bouquet{min-height:235px;border:2px solid #fff;background:linear-gradient(145deg,#fff,#f6eaff);border-radius:22px 22px 27px 27px;box-shadow:0 5px 0 #a889c733,0 13px 25px #50365318,0 0 0 1px #d8c1e8;transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+.bouquet:nth-child(5n+1){background:linear-gradient(145deg,#fff9f0,#f8e4f0)}
+.bouquet:nth-child(5n+2){background:linear-gradient(145deg,#f8fff8,#e2f3e8)}
+.bouquet:nth-child(5n+3){background:linear-gradient(145deg,#fffaff,#eee3ff)}
+.bouquet:nth-child(5n+4){background:linear-gradient(145deg,#fffbee,#ffedc9)}
+.bouquet:nth-child(5n){background:linear-gradient(145deg,#f5fbff,#e1edff)}
+.bouquet:before{border:1px dashed #c5a5d9;inset:7px;border-radius:16px}
+.bouquet:hover{transform:translateY(-9px) rotate(-1.4deg);box-shadow:0 9px 0 #9e7c9a22,0 22px 32px #50365330;filter:saturate(1.08)}
+.bouquet .flower{height:112px;font-size:70px;animation:flowerBob 4s ease-in-out infinite;filter:drop-shadow(0 6px 4px #6d3d5c24)}
+.bouquet:nth-child(2n) .flower{animation-delay:-1.6s}.bouquet:nth-child(3n) .flower{animation-delay:-2.5s}
+.bouquet h3{font-family:'Fraunces',serif;font-size:17px;line-height:1.12;font-weight:700;min-height:38px;color:#59366e}
+.bouquet .open{background:linear-gradient(100deg,#70458d,#a16db1);font-family:'Nunito',sans-serif;font-weight:800;box-shadow:0 4px 0 #4b2b62;transition:transform .2s,filter .2s}
+.bouquet .open:hover{background:linear-gradient(100deg,#8e5ba8,#c07cae);transform:translateY(-2px);filter:brightness(1.06)}
+.clover{font-size:18px;filter:drop-shadow(0 2px 2px #fff)}
+.extras{gap:20px}
+.paper-panel,.feature-card{background:linear-gradient(145deg,#fffdfd,#f4eaff 68%,#fcebf4);border:2px solid #fff;box-shadow:0 6px 0 #b99acb55,0 15px 28px #50365316,0 0 0 1px #d7bee7;border-radius:22px}
+.paper-panel h3,.feature-card h3{font-family:'Fraunces',serif;font-size:22px;font-weight:700;letter-spacing:-.4px}
+.paper-panel p,.feature-card p{font-family:'Nunito',sans-serif;font-weight:600}
+.pill,.soft-btn{background:linear-gradient(145deg,#fff,#f0e2fb);border:1px solid #c8a9dc;box-shadow:0 3px 0 #d7c2e7;font-family:'Nunito',sans-serif;font-weight:800;transition:transform .2s,box-shadow .2s}
+.pill:hover,.soft-btn:hover{background:linear-gradient(145deg,#fff2f8,#e8dcff);box-shadow:0 5px 0 #d7c2e7;transform:translateY(-2px)}
+.cat-panel{background:radial-gradient(circle at 12% 15%,#986bb7 0 3px,transparent 4px),linear-gradient(130deg,#39204f,#69427f 62%,#8b5e91);border:2px solid #e7c9f3;box-shadow:0 9px 0 #4b2c6144,0 17px 30px #39204f30}
+.cat-face{filter:drop-shadow(0 5px 4px #1d102a66);animation:catWiggle 5s ease-in-out infinite}
+.feature-card{position:relative;overflow:hidden}
+.feature-card:after{content:'✿';position:absolute;right:13px;top:7px;font-size:26px;color:#c69bd8;opacity:.55;pointer-events:none}
+.feature-icon{filter:drop-shadow(0 4px 2px #65437a22)}
+.status-chip{background:linear-gradient(90deg,#f6e9ff,#ffeaf1);border-color:#d8b6e5;color:#77508e;font-family:'Nunito',sans-serif;font-weight:800}
+.action-btn{background:linear-gradient(100deg,#684384,#a16db1);font-family:'Nunito',sans-serif;font-weight:800;box-shadow:0 4px 0 #432956;transition:transform .2s,filter .2s}
+.action-btn:hover{background:linear-gradient(100deg,#8052a0,#bd7eaf);filter:brightness(1.04)}
+.feature-card input,.feature-card textarea,.feature-card select{font-family:'Nunito',sans-serif;font-weight:600;background:#fffdfd;border:1.5px solid #d4b8e3}
+.snack-tile{background:linear-gradient(145deg,#fff,#f5eaff);border:2px solid #fff;box-shadow:0 5px 0 #b99acb55,0 10px 20px #50365312;transition:transform .2s}
+.snack-tile:nth-child(2){background:linear-gradient(145deg,#fffdf0,#ffedc9)}.snack-tile:nth-child(3){background:linear-gradient(145deg,#fff4f8,#f8dce9)}.snack-tile:nth-child(4){background:linear-gradient(145deg,#f3fbff,#e0edff)}
+.snack-tile:hover{transform:translateY(-5px) rotate(-1deg)}
+.snack-tile b{font-family:'Fraunces',serif;font-size:17px}
+.footer{position:relative;margin-top:25px;padding:42px 15px 18px;background:linear-gradient(90deg,#f5e8fb99,#ffeaf399,#e7e9ff99);border-radius:24px;border:1px solid #fff;box-shadow:0 8px 25px #50365310}
+.footer .quote{font-family:'Fraunces',serif;font-size:clamp(19px,3vw,26px);font-weight:700;color:#67427d}
+.letter{background:radial-gradient(circle at 95% 5%,#ffe4ef 0 60px,transparent 61px),linear-gradient(145deg,#fffdf6,#f6eaff 60%,#fceaf2);border:7px double #bb91d1;box-shadow:0 25px 80px #100a16aa,0 0 0 5px #fff4}
+.letter h2{font-family:'Fraunces',serif;font-size:clamp(27px,5vw,36px)}
+.letter p{font-family:'Nunito',sans-serif;font-size:16px;font-weight:650;line-height:1.75}
+.letter .signoff{font-family:'Caveat',cursive;font-size:25px}
+.secret{background:linear-gradient(145deg,#8052a0,#bd79a8);border-color:#fff1ff;box-shadow:0 7px 18px #2b193b55,0 0 0 5px #ffffff66;animation:secretPulse 3.5s ease-in-out infinite}
+.toast{font-family:'Nunito',sans-serif;font-weight:800;background:linear-gradient(100deg,#39204f,#70478c);border:1px solid #d8b9ed}
+@keyframes flowerBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-5px) rotate(1deg)}}
+@keyframes catWiggle{0%,90%,100%{transform:rotate(0)}93%{transform:rotate(-7deg)}96%{transform:rotate(6deg)}}
+@keyframes secretPulse{0%,100%{box-shadow:0 7px 18px #2b193b55,0 0 0 4px #ffffff55}50%{box-shadow:0 7px 22px #2b193b66,0 0 0 7px #ffffff33}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:620px){.shopfront{border-width:6px;border-radius:22px}.shopfront:after{font-size:14px;letter-spacing:6px}.section-head:before{left:calc(50% - 145px)}.section-head:after{right:calc(50% - 145px)}.bouquet{min-height:205px}.bouquet .flower{height:94px;font-size:59px}.bouquet h3{font-size:15px}.footer{padding:30px 12px 15px}}
+
+
+/* Raksh's approved shopkeeper character: use the supplied square illustration without cropping. */
+.shopkeeper{
+  width:min(100%,300px);height:330px;min-height:0;object-fit:contain;object-position:center;
+  padding:0;background:#e8d9d5;border:5px solid #fff0fb;border-radius:30px 30px 22px 22px;
+  box-shadow:0 0 0 4px #c69edb,0 15px 35px #160b2780;filter:none;
+}
+@media(max-width:900px){.shopkeeper{width:230px;height:260px}}
+@media(max-width:620px){.shopkeeper{width:220px;height:230px;object-fit:contain;border-radius:26px}}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">🪻 <span>Raksh’s</span> Little Flower Shop 💜</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home 💜</a><a href="#bouquets">Bouquets 🪻</a><a href="#plans">The plan drawer 📌</a><a href="#journal">Our little journal ✍️</a><a href="#calendar">Calendar 🗓️</a><a href="#cat-corner">Tintu 🐈</a>
+      </div>
+      <button class="nav-cta" id="dontClick">Definitely do not click 🐈</button>
+    </nav>
+  </header>
+
+  <main class="wrap" id="home">
+    <section class="shopfront" aria-label="Welcome to Raksh's flower shop">
+      <div class="chalk"><small>Open whenever you need us · online from everywhere</small>Welcome to your little flower shop, Raksh! 💜<br><br>Pick a bouquet, inspect the merchandise, and try not to let Tintu run the place. 🐈</div>
+      <div class="sign"><h1>Raksh’s<br>Little Flower Shop</h1><p>purple flowers for every mood · Raksh ♡</p></div>
+      <img class="shopkeeper" src="./assets/raksh-character.png" alt="Rakshitha's illustrated character holding two bright flowers" loading="eager" decoding="async">
+      <div class="welcome-note">A note from the management 💜<br><small>Welcome, Raksh. Shop rules: take what you need, open as many bouquets as you like, and report major gossip to management. Complaints about the management will be ignored by the management. 🐈</small><span class="note-stamp">APPROVED BY TINTU 🐾</span></div>
+    </section>
+
+    <section id="bouquets">
+      <div class="section-head"><div class="eyebrow">🐾 The flower counter · no purchase necessary 🐾</div><h2>Pick a bouquet, Raksh ♡</h2><p>Bad day? Big news? Random Tuesday? There is a bouquet for that. Management has range. 💜</p></div>
+      <div class="bouquet-grid" id="bouquetGrid"></div>
+    </section>
+
+    <section class="extras" id="memories">
+      <article class="paper-panel">
+        <h3>More things from management 🐈</h3>
+        <p>Because ten bouquets apparently weren’t enough. Browse responsibly. We have very little supervision.</p>
+        <div class="mini-actions">
+          <button class="pill" data-extra="facts">🐈 Extremely important facts</button>
+          <button class="pill" data-extra="achievement">💜 Achievement wall</button>
+          <button class="pill" data-extra="random">🎲 Random nonsense</button>
+          <button class="pill" data-extra="memory">🌷 The memory drawer</button>
+          <button class="pill" data-extra="distance">📮 Long-distance survival kit</button>
+        </div>
+      </article>
+      <article class="cat-panel" id="cat-corner">
+        <div class="cat-face" aria-hidden="true">🐈</div>
+        <div><h3>Tintu’s corner 🐾</h3><p>Meet Tintu, our head of security, chief nap officer and unpaid shop supervisor. He has no qualifications, but the confidence is extraordinary.</p><button id="catBtn">Ask Tintu for advice 🐈</button></div>
+      </article>
+    </section>
+    <section class="new-section" id="plans">
+      <div class="section-head"><div class="eyebrow">📌 Plans currently under investigation</div><h2>The Plan Drawer</h2><p>Several excellent ideas. Very little execution so far. Let's fix that.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card plan-card"><div class="feature-icon">🏺</div><h3>The pottery plan</h3><p>We said we'd try pottery. There should be evidence of this plan somewhere. Until then, it remains a highly anticipated artistic event.</p><span class="status-chip">Status: pending, obviously</span></article>
+        <article class="feature-card plan-card"><div class="feature-icon">🗺️</div><h3>The meetup list</h3><p>All those places, cafés, activities and random detours we've discussed. Add them here before we forget another perfectly good plan.</p><span class="status-chip">Status: needs scheduling</span></article>
+        <article class="feature-card plan-card"><div class="feature-icon">🍅</div><h3>The snack constitution</h3><p>Ketchup: essential. Malkist cheese crackers: protected. Mayonnaise: apparently a food group. Tintu is not authorised to audit this.</p><span class="status-chip">Status: non-negotiable</span></article>
+        <article class="feature-card plan-card"><div class="feature-icon">🥤</div><h3>The soda laboratory</h3><p>Raksh's established procedure: open Coke, leave it until the fizz has clocked out, then drink it. Science has questions. Management has given up.</p><span class="status-chip">Status: carbonation under review</span></article>
+      </div>
+      <div class="plan-add feature-card">
+        <h3>Add another plan</h3><p>Pottery is not going to organise itself. Neither are the other seventeen plans.</p>
+        <form id="planForm" class="inline-form"><input id="planInput" maxlength="100" placeholder="e.g. Go to that little café..." required><button class="action-btn" type="submit">Add to the list +</button></form>
+        <ul id="planList" class="saved-list"></ul>
+      </div>
+    </section>
+
+    <section class="new-section" id="journal">
+      <div class="section-head"><div class="eyebrow">✍️ Dispatches from two very busy people</div><h2>The Little Journal</h2><p>Write down the tiny things, the big things, the weird things. Future-us can read them later.</p></div>
+      <div class="journal-layout">
+        <article class="feature-card journal-compose">
+          <h3>Leave a note</h3>
+          <form id="journalForm">
+            <label for="journalAuthor">Who's writing?</label><select id="journalAuthor"><option value="Raksh">Raksh</option><option value="Allu">Allu</option></select>
+            <label for="journalTitle">Give this entry a title</label><input id="journalTitle" maxlength="90" placeholder="A very eventful Tuesday..." required>
+            <label for="journalText">What's happened?</label><textarea id="journalText" rows="5" maxlength="3000" placeholder="The story, the side plot, the unnecessary details..." required></textarea>
+            <label for="journalPhoto">Add a picture (optional)</label><input id="journalPhoto" type="file" accept="image/*">
+            <div id="photoPreview" class="photo-preview" aria-live="polite">No picture selected. The paparazzi are on break.</div>
+            <button class="action-btn" type="submit">Pin this entry 📌</button>
+          </form>
+          <p class="small-note">A little technical note: this first version saves entries and photos in this browser only. It does not send them to the other person's device yet.</p>
+        </article>
+        <article class="feature-card journal-wall"><div class="journal-wall-head"><div><h3>Recent dispatches</h3><p>Our very unofficial archive.</p></div><button class="soft-btn" id="exportJournal" type="button">Export entries ↓</button></div><div id="journalEntries" class="journal-entries"><p class="empty-state">No entries yet. Someone start the archive.</p></div></article>
+      </div>
+    </section>
+
+    <section class="new-section" id="calendar">
+      <div class="section-head"><div class="eyebrow">🗓️ Dates, plans & other attempts at organisation</div><h2>The Very Important Calendar</h2><p>Put the plan in writing. This is how we make it harder to accidentally forget.</p></div>
+      <div class="calendar-layout">
+        <article class="feature-card">
+          <h3>Add something to the calendar</h3>
+          <form id="eventForm">
+            <label for="eventName">What's happening?</label><input id="eventName" maxlength="100" placeholder="Pottery day / video call / café plan" required>
+            <label for="eventDate">Date</label><input id="eventDate" type="date" required>
+            <label for="eventWho">Who's involved?</label><select id="eventWho"><option>Both of us</option><option>Raksh</option><option>Allu</option></select>
+            <label for="eventNote">Extra details (optional)</label><input id="eventNote" maxlength="180" placeholder="Bring questionable amounts of enthusiasm">
+            <button class="action-btn" type="submit">Add to calendar +</button>
+          </form>
+        </article>
+        <article class="feature-card"><div class="journal-wall-head"><h3>Upcoming events</h3><span class="status-chip">Management-approved-ish</span></div><div id="eventList" class="event-list"><p class="empty-state">Nothing scheduled. Suspicious.</p></div></article>
+      </div>
+    </section>
+
+    <section class="new-section snack-section">
+      <div class="section-head"><div class="eyebrow">🍅 The highly scientific snack records</div><h2>Raksh's Snack & Soda Department</h2><p>For documentation purposes. Not for judgement. (Some judgement.)</p></div>
+      <div class="snack-grid"><div class="snack-tile"><span>🍅</span><b>Ketchup</b><small>Apparently the answer to most food-related questions.</small></div><div class="snack-tile"><span>🧀</span><b>Malkist cheese crackers</b><small>Stock levels should be monitored at all times.</small></div><div class="snack-tile"><span>🥄</span><b>Mayonnaise</b><small>There is no such thing as too much, according to the department.</small></div><div class="snack-tile"><span>🥤</span><b>De-fizzed soda</b><small>Opens Coke. Leaves it open. Waits for the bubbles to resign. Drinks it. A process.</small></div></div>
+    </section>
+
+    <footer class="footer"><div class="quote">“A little purple shop for my favourite nuisance.” ♡</div><small>Made with purple flowers, questionable management & Tintu’s supervision</small><div style="font-size:22px;margin-top:15px">🪻　🍀　🐈　💜　🪻</div></footer>
+  </main>
+
+  <button class="secret" id="secretBtn" aria-label="A secret little surprise" title="A tiny surprise">🍀</button>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <article class="letter"><button class="close" id="closeModal" aria-label="Close letter">×</button><div class="letter-flower" id="letterFlower">💐</div><h2 id="letterTitle">A little note</h2><p id="letterText"></p><div class="signoff" id="letterSignoff">From your favourite person ♡</div><div class="tiny">P.S. You can come back and open this whenever you like.</div></article>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const bouquets = [
+      {id:'sad',title:"When you're sad",flower:'💜',tag:'A soft landing',text:"Well. This is rubbish.\n\nFirst: get comfortable. Second: eat something. Third: tell me what happened, preferably with all the unnecessary details. You can rant, complain, send voice notes or simply exist on call while we do our separate things. I recommend snacks. This is not medical advice.\n\nAnd don't start being mean to yourself. I will have to object.",sign:'Your remote complaints department ♡'},
+      {id:'happy',title:"When you're happy",flower:'🪻',tag:'Good news department',text:"I hope you've told me already. If not, why am I finding out through a website? Very poor communication.\n\nTell me everything. The unnecessary details, the background characters, the side plot and the part that could have been explained in three words. I want the director’s cut. Please do not withhold the gossip.",sign:'Your very invested audience ♡'},
+      {id:'excited',title:"When you're excited",flower:'💜',tag:'ALL CAPS REQUIRED',text:"PLEASE. I need the full story.\n\nStart from the beginning. No skipping. No 'long story short'. I did not open this establishment to receive a summary.\n\nBe excited. Be loud. Be ridiculously happy. I shall be matching your energy, subject to battery availability.",sign:'Management (currently screaming) ♡'},
+      {id:'achieved',title:'When you achieve something',flower:'🪻',tag:'Official celebration bouquet',text:"EXCUSE ME??? LOOK AT YOU.\n\nCongratulations, you absolute star. I hope you take a moment to enjoy this properly instead of immediately finding the next thing to worry about. You worked for this. It is yours.\n\nNow go celebrate. And yes, I expect a detailed report.",sign:'Your proudest menace ♡'},
+      {id:'doubt',title:"When you think you can't do it",flower:'💜',tag:'A tiny reality check',text:"First of all, who said that? I would like a word.\n\nSecondly, you don't have to figure out the entire mountain today. Just deal with the next step. Take a break if you need one, then try again.\n\nI believe you can do more than your brain is currently allowing you to believe. Annoying, isn't it? Now go on.",sign:'Your unofficial support department ♡'},
+      {id:'miss',title:'When you miss me',flower:'🪻',tag:'Understandable, really',text:"Understandable. I am an acquired taste and apparently difficult to replace.\n\nCall me. Send me a ridiculous reel. Tell me something that happened. I remain available for unnecessary commentary. This website cannot gossip back. Yet.",sign:'Your favourite nuisance ♡'},
+      {id:'pretty',title:'When you feel pretty',flower:'🪻',tag:'Correct observation',text:"As you should. Please proceed with your day knowing that the evidence supports your conclusion.\n\nTake the picture. Wear the outfit. Admire yourself for an unreasonable amount of time. I fully support this extremely important research.",sign:'The Compliments Committee ♡'},
+      {id:'motivation',title:'When you need motivation',flower:'🪻',tag:'No motivational seminar',text:"Right. Up you get. Drink some water. Wash your face. Put on a song. Do the thing.\n\nYou do not need to become a completely new person by 6 PM. Just do one small thing that future-you will appreciate.\n\nThere. Motivational speech over. Please exit through the gift shop.",sign:'Your bossy little flower supplier ♡'},
+      {id:'angry',title:"When you're angry",flower:'🪻',tag:'Before you send that text...',text:"Okay. Put the phone down for approximately twelve seconds.\n\nNow tell me what happened. We can be reasonable, unreasonable, or simply sit here and judge the situation together. But maybe don't send the paragraph just yet. Let it marinate.\n\nI am listening. And I have opinions.",sign:'Your personal complaints desk ♡'},
+      {id:'overthink',title:"When you're overthinking",flower:'🪻',tag:'Brain meeting cancelled',text:"Has your brain scheduled another emergency meeting about something that hasn't even happened?\n\nPlease inform the committee that the meeting is cancelled. You do not have to solve imaginary problems tonight. Come back to what's actually happening. Have a snack. Breathe. Distract yourself with a cat video.\n\nOne thought at a time, professor.",sign:'The Department of Enough Already ♡'}
+      ,{id:'lonely',title:'When you feel lonely',flower:'🪻',tag:'Company, minus the commute',text:"Well, that's not ideal. You could call me, you know. I do occasionally answer my phone.\n\nYou don't need to have an interesting update or a properly organised conversation. We can talk nonsense, sit on call doing absolutely nothing, or exchange five-minute updates that somehow take an hour. Different places, same nonsense.",sign:'Your slightly noisy friend ♡'}
+      ,{id:'sleepless',title:"When you can't sleep",flower:'🌙',tag:'The midnight department',text:"It's late. Why are we awake? What is the agenda? Who scheduled this?\n\nPut your phone down after reading this (yes, I see the irony), get comfortable and give your brain absolutely no new material. No life decisions at this hour. The committee is closed.",sign:'Management, operating after hours ♡'}
+      ,{id:'bored',title:"When you're bored",flower:'🪻',tag:'Emergency entertainment',text:"Congratulations, you have reached peak boredom. Your options include sending me a random thought, finding a cat video, making a snack or starting a hobby you'll abandon by Thursday.\n\nPersonally, I recommend bothering me. Excellent value for money. Free, even.",sign:'Your entertainment department ♡'}
+      ,{id:'distraction',title:'When you need a distraction',flower:'💜',tag:'Look! Something shiny',text:"Quick. Think of a cat wearing a tiny hat. Now imagine it has a job. Perhaps a florist. Perhaps your replacement as shop manager.\n\nThere. A brief interruption to whatever nonsense your brain was doing. Want another distraction? Go look at the bouquets again. I put effort into those.",sign:'The Department of Random Thoughts ♡'}
+      ,{id:'reminder',title:'When you need a little reminder',flower:'💜',tag:'A tiny, non-dramatic reminder',text:"Just a reminder that you're doing alright, even on the days when your to-do list looks personally offended by you.\n\nYou are allowed to take your time, change your mind, have an off day and still be very much yourself. Also, drink some water. This is the final warning.",sign:'From your favourite flower supplier ♡'},
+    ];
+    const portrait=document.querySelector('.shopkeeper');
+    portrait.addEventListener('error',()=>{if(!portrait.dataset.fallback){portrait.dataset.fallback='1';portrait.src='./assets/raksh-photo.jpg';}else{portrait.alt='Rakshitha, the flower shopkeeper';portrait.style.visibility='hidden';portrait.parentElement.classList.add('portrait-unavailable');}});
+    const grid=document.getElementById('bouquetGrid');
+    bouquets.forEach((b,i)=>{const card=document.createElement('article');card.className='bouquet';card.innerHTML=`<span class="clover">${i%3===0?'🍀':'🐾'}</span><div class="flower" aria-hidden="true">${b.flower}</div><h3>${b.title}</h3><button class="open" type="button" data-bouquet="${b.id}">Open your bouquet 💜 <span>↗</span></button>`;grid.appendChild(card)});
+    const modal=document.getElementById('modal');
+    function openLetter(title,text,flower='💐',sign='From your favourite person ♡'){document.getElementById('letterTitle').textContent=title;document.getElementById('letterText').textContent=text;document.getElementById('letterFlower').textContent=flower;document.getElementById('letterSignoff').textContent=sign;modal.classList.add('show');document.getElementById('closeModal').focus()}
+    function closeLetter(){modal.classList.remove('show')}
+    grid.addEventListener('click',e=>{const btn=e.target.closest('[data-bouquet]');if(!btn)return;const b=bouquets.find(x=>x.id===btn.dataset.bouquet);openLetter(b.title,b.text,b.flower,b.sign)});
+    document.getElementById('closeModal').addEventListener('click',closeLetter);modal.addEventListener('click',e=>{if(e.target===modal)closeLetter()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLetter()});
+    const toast=document.getElementById('toast');let toastTimer;function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2600)}
+    document.getElementById('catBtn').addEventListener('click',()=>{const lines=['Tintu says: take a nap. It is an expert in this field. 🐈','Tintu has reviewed your situation and recommends snacks. 🍪','Tintu says you are doing fine. It would know. It has never paid a bill. 🐾','Tintu has walked across the keyboard and submitted: meow. Valid advice, honestly. 🐈‍⬛'];showToast(lines[Math.floor(Math.random()*lines.length)])});
+    document.querySelectorAll('[data-extra]').forEach(btn=>btn.addEventListener('click',()=>{const extras={facts:['Important fact: you are legally required to accept compliments from this website.','Scientific finding: 87% of problems improve after a snack. The remaining 13% require gossip.','Tintu is not an employee. He is the landlord. We are all just living here.'],achievement:['Achievement unlocked: survived another day of being you. Quite an achievement, frankly.','Achievement unlocked: made someone smile. (Probably me. I am counting it.)','Achievement unlocked: opened a website instead of doing something productive. Iconic.'],random:['Tintu has promoted himself to assistant manager. Nobody approved this.','Breaking news: Tintu refuses to work despite excellent fish benefits.','Your bouquet has been inspected. The flowers are real. The florist is questionable.'],memory:['Memory drawer is waiting for your favourite photos and inside jokes. Add your own little collection here when you edit the site!'],distance:['Long-distance friendship status: geographically inconvenient, emotionally still in the group chat. 📮','Reminder: send the random photo. Make the call. Share the tiny update. There is no minimum gossip quota, but I strongly encourage exceeding it.','Tintu has checked the distance between you two. He says it is unacceptable and has filed a complaint with the universe. 🐈']};const list=extras[btn.dataset.extra];showToast(list[Math.floor(Math.random()*list.length)])}));
+    document.getElementById('dontClick').addEventListener('click',()=>openLetter('You clicked it. Obviously.','I specifically said do not click it.\n\nAnyway, since you are here: take this tiny flower, you curious little creature. 🌷','🐈','Management (me) is disappointed. Tintu is impressed. ♡'));
+    document.getElementById('secretBtn').addEventListener('click',()=>openLetter('The secret bouquet','This bouquet is for no particular reason. You do not need to be sad, happy, successful, productive or remotely interesting to deserve a little nice thing.\n\nYou just get one. Because I said so.','💐','From your favourite nuisance ♡'));
+    const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+
+    // Small local notebook, plan drawer and calendar. Data stays in this browser for now.
+    const STORAGE={journal:'rakshShopJournalV1',plans:'rakshShopPlansV1',events:'rakshShopEventsV1'};
+    const readStore=(key)=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}};
+    const writeStore=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+    const escapeHTML=(value)=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const planForm=document.getElementById('planForm'),planInput=document.getElementById('planInput'),planList=document.getElementById('planList');
+    function renderPlans(){const items=readStore(STORAGE.plans);planList.innerHTML=items.map((x,i)=>`<li>${escapeHTML(x)} <button class="delete-entry" data-del-plan="${i}">remove</button></li>`).join('')||'<li>No extra plans yet. Suspiciously organised.</li>'}
+    planForm.addEventListener('submit',e=>{e.preventDefault();const items=readStore(STORAGE.plans);items.push(planInput.value.trim());writeStore(STORAGE.plans,items);planInput.value='';renderPlans();showToast('Plan filed. Someone hold us to it. 📌')});
+    planList.addEventListener('click',e=>{const b=e.target.closest('[data-del-plan]');if(!b)return;const a=readStore(STORAGE.plans);a.splice(Number(b.dataset.delPlan),1);writeStore(STORAGE.plans,a);renderPlans()});renderPlans();
+
+    const journalForm=document.getElementById('journalForm'),photoInput=document.getElementById('journalPhoto'),preview=document.getElementById('photoPreview');let pendingPhoto='';
+    photoInput.addEventListener('change',()=>{const file=photoInput.files[0];pendingPhoto='';if(!file){preview.textContent='No picture selected. The paparazzi are on break.';return}if(!file.type.startsWith('image/')){preview.textContent='Please choose an image file.';return}if(file.size>900000){preview.textContent='That picture is a little too large. Please choose one under 900 KB.';photoInput.value='';return}const reader=new FileReader();reader.onload=()=>{pendingPhoto=reader.result;preview.innerHTML=`<img alt="Journal photo preview" src="${pendingPhoto}">`};reader.readAsDataURL(file)});
+    function renderJournal(){const entries=readStore(STORAGE.journal).sort((a,b)=>b.created-a.created);document.getElementById('journalEntries').innerHTML=entries.map((x,i)=>`<article class="journal-entry"><div class="entry-meta">${escapeHTML(x.author)} · ${new Date(x.created).toLocaleString()}</div><h4>${escapeHTML(x.title)}</h4><p>${escapeHTML(x.text)}</p>${x.photo?`<img src="${x.photo}" alt="Photo attached to journal entry">`:''}<div class="entry-actions"><button class="delete-entry" data-del-entry="${x.id}">delete entry</button></div></article>`).join('')||'<p class="empty-state">No entries yet. Someone start the archive.</p>'}
+    journalForm.addEventListener('submit',e=>{e.preventDefault();const entries=readStore(STORAGE.journal);entries.push({id:String(Date.now())+Math.random().toString(16).slice(2),author:document.getElementById('journalAuthor').value,title:document.getElementById('journalTitle').value.trim(),text:document.getElementById('journalText').value.trim(),photo:pendingPhoto,created:Date.now()});try{writeStore(STORAGE.journal,entries);journalForm.reset();pendingPhoto='';preview.textContent='No picture selected. The paparazzi are on break.';renderJournal();showToast('Entry pinned to the journal. 📌')}catch(err){showToast('Storage is full. Try a smaller photo.')}});
+    document.getElementById('journalEntries').addEventListener('click',e=>{const b=e.target.closest('[data-del-entry]');if(!b)return;writeStore(STORAGE.journal,readStore(STORAGE.journal).filter(x=>x.id!==b.dataset.delEntry));renderJournal()});
+    document.getElementById('exportJournal').addEventListener('click',()=>{const data=JSON.stringify({journal:readStore(STORAGE.journal),plans:readStore(STORAGE.plans),events:readStore(STORAGE.events)},null,2);const url=URL.createObjectURL(new Blob([data],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='raksh-and-allu-notebook.json';a.click();URL.revokeObjectURL(url)});renderJournal();
+
+    const eventForm=document.getElementById('eventForm');function renderEvents(){const events=readStore(STORAGE.events).sort((a,b)=>a.date.localeCompare(b.date));document.getElementById('eventList').innerHTML=events.map(x=>`<article class="event-item"><div class="event-date">${new Date(x.date+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})} · ${escapeHTML(x.who)}</div><h4>${escapeHTML(x.name)}</h4>${x.note?`<p>${escapeHTML(x.note)}</p>`:''}</article>`).join('')||'<p class="empty-state">Nothing scheduled. Suspicious.</p>'}
+    eventForm.addEventListener('submit',e=>{e.preventDefault();const events=readStore(STORAGE.events);events.push({name:document.getElementById('eventName').value.trim(),date:document.getElementById('eventDate').value,who:document.getElementById('eventWho').value,note:document.getElementById('eventNote').value.trim()});writeStore(STORAGE.events,events);eventForm.reset();renderEvents();showToast('Calendar updated. This is now official-ish. 🗓️')});renderEvents();
+
+  </script>
+</body>
+</html>
